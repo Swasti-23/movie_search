@@ -115,5 +115,3 @@ python movie_search.py --query "spy thriller in Paris" --top-n 2
 
 ```
 
-Would you like me to also prepare a **minimal academic submission version** (shorter, straight to the point) for when you submit this assignment formally?
-```
