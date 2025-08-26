@@ -113,5 +113,3 @@ python movie_search.py --query "spy thriller in Paris" --top-n 2
 
 ✅ That’s it! You now have a working **semantic search tool for movies**.
 
-```
-
